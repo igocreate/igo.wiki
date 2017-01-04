@@ -1,6 +1,5 @@
-# Igo Web Framework
 
-## Presentation
+## Igo Presentation
 
 Igo is a complete web Framework for Node.js, including :
 - Pre-configured [Express](http://expressjs.com/) and middlewares

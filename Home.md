@@ -35,4 +35,4 @@ Go to [localhost:3000](http://localhost:3000) and start coding.
 Type ```mocha``` to run the unit tests.
 
 ## 📖 Documentation
-Read the [full documentation here](/igocreate/igo/wiki/Presentation).
+Read the [full documentation here](Igo-Documentation).

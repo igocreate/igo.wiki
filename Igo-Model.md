@@ -1,6 +1,4 @@
 
-# Igo Models
-
 The Igo Model API for MySQL is the only part of Igo that is not just the integration of another module.
 As you will notice, the syntax was very inspired by [Ruby on Rails Active Record](http://guides.rubyonrails.org/active_record_basics.html).
 
